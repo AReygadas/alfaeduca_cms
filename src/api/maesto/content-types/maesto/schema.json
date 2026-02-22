@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "maestos",
+  "info": {
+    "singularName": "maesto",
+    "pluralName": "maestos",
+    "displayName": "Maesto"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Nombre": {
+      "type": "string"
+    },
+    "Telefono": {
+      "type": "string"
+    },
+    "Especialidad": {
+      "type": "string"
+    }
+  }
+}
